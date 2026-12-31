@@ -1,4 +1,4 @@
-# Marcador MCP Radar · 2026-12-30
+# Marcador MCP Radar · 2026-12-31
 
 | Métrica | Valor |
 |---|---|
